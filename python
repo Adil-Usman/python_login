@@ -1,0 +1,42 @@
+print("-----------------LOGIN SYSTEM-------------")
+#Authentication Section
+auth1= input("Please Enter Your User Name:")
+auth2= input("Please Enter Your Password:")
+
+
+user=False
+password=False
+
+if(auth1=="admin"):
+    user=True
+else:
+    print("Wrong Username")
+
+
+if(auth2=="admin123"):
+    password=True
+else:
+    print("Wrong Password")    
+
+
+if(user==True and password==True):
+    print("Welcome! To Grade Checker")
+    marks=int(input("Enter Your Marks"))
+    if(marks>=90):
+        print("You Are Passed,You Got A Grade ")
+    elif(marks>=80):
+        print("You Are Passed,You Got B+ Grade")    
+    elif(marks>=70):
+        print("You Are Passed,You Got B Grade")    
+    elif(marks>=60):
+        print("You Are Passed,You Got C+ Grade")    
+    elif(marks>=50):
+        print("You Are Passed,You Got C Grade")    
+    else:
+        print("You are Failed ,You Got F Grade")    
+
+
+
+
+
+
